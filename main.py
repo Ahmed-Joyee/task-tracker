@@ -40,7 +40,7 @@ def find_task(tasks, task_id):
 
 
 def complete_task(tasks, task_id):
-    find_task(tasks, task_id)["done"] = True
+    find_task(tasks, task_id)["done"] = False
 
 
 def delete_task(tasks, task_id):
