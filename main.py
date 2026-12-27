@@ -3,7 +3,6 @@
 import argparse
 import json
 import sys
-import os
 from pathlib import Path
 
 DEFAULT_FILE = Path("tasks.json")
